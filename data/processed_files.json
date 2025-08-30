@@ -1,0 +1,65 @@
+{
+  "resume_7.pdf": {
+    "mtime": 1756466529.3455172,
+    "hash": "1203a53fad8e941e2fb2dba5ad596a91",
+    "processed_at": "2025-08-29T14:29:56.418596",
+    "candidate_id": 1,
+    "status": "new"
+  },
+  "resume_9.pdf": {
+    "mtime": 1756466529.344088,
+    "hash": "1d6012f0e691d0ed4940bd5c3e09828b",
+    "processed_at": "2025-08-29T14:29:57.011360",
+    "candidate_id": 2,
+    "status": "new"
+  },
+  "resume_1.pdf": {
+    "mtime": 1756466529.342828,
+    "hash": "7b8955206d6c013d84808012b80845fe",
+    "processed_at": "2025-08-29T14:29:57.598983",
+    "candidate_id": 3,
+    "status": "new"
+  },
+  "resume_2 .pdf": {
+    "mtime": 1756466529.341161,
+    "hash": "73491181551b3ea2500a4807a9abca58",
+    "processed_at": "2025-08-29T14:31:11.050093",
+    "candidate_id": 4,
+    "status": "new"
+  },
+  "resume_3.pdf": {
+    "mtime": 1756466528.6962934,
+    "hash": "d65319a1474bd5a95c76bf61cd88373a",
+    "processed_at": "2025-08-29T14:31:11.369691",
+    "candidate_id": 5,
+    "status": "new"
+  },
+  "resume_4.pdf": {
+    "mtime": 1756466528.694471,
+    "hash": "f08a70c9771aec40ed8f4cfa35871c5c",
+    "processed_at": "2025-08-29T14:31:11.721493",
+    "candidate_id": 6,
+    "status": "new"
+  },
+  "resume_5.pdf": {
+    "mtime": 1756466528.6924274,
+    "hash": "534ba1cffba50f82850e68b046ce932d",
+    "processed_at": "2025-08-29T14:31:12.121524",
+    "candidate_id": 7,
+    "status": "new"
+  },
+  "resume_6.pdf": {
+    "mtime": 1756466528.6899192,
+    "hash": "8ac6c20732ae9c3106c1458e53ee12f2",
+    "processed_at": "2025-08-29T14:31:12.521215",
+    "candidate_id": 8,
+    "status": "new"
+  },
+  "resume_8.pdf": {
+    "mtime": 1756466528.6880689,
+    "hash": "fb92494b08e10bcd9a63c9bc1d1e2b2a",
+    "processed_at": "2025-08-29T14:31:12.830549",
+    "candidate_id": 9,
+    "status": "new"
+  }
+}
